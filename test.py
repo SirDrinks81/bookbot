@@ -1,10 +1,10 @@
-#def sort_on(items):
-    #return items["num"]
+car = {
+  "brand": "Toyota",
+  "model": "Prius",
+  "year": 2019
+}
 
-vehicles = [
-    {"name": "car", "num": 7},
-    {"name": "plane", "num": 10},
-    {"name": "boat", "num": 2}
-]
-vehicles.sort(reverse=True, key=sort_on)
-print(vehicles)
+print(car["brand"])  # Toyota
+print(car["model"])  # Prius
+print(car["year"])   # 2019
+print(car)
