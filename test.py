@@ -1,15 +1,8 @@
-car = {
-  "brand": "Toyota",
-  "model": "Prius",
-  "year": 2019
-}
+import sys
 
-print(car["brand"])  # Toyota
-print(car["model"])  # Prius
-print(car["year"])   # 2019
-print(car)
+print(f"command line arguments: {sys.argv}")
+print(f"{len(sys.argv)} arguments")
 
-for key in car:
-    print(f"{key} {car[key]}")
+
         
     
