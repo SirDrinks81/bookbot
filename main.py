@@ -8,9 +8,14 @@ def main():
     num_words = get_num_words(text)
     chars_dict = get_chars_dict(text)
     chars_sort = get_chars_sort(chars_dict)
+    print("============ BOOKBOT ============")
+    print(f"Analyzing book found at {book_path}...")
+    print("----------- Word Count ----------")
     print(f"{num_words} words found in the document")
-    print(chars_dict)
-    print(chars_sort)
+    print("--------- Character Count -------")
+    for key in chars_sort:
+        print(f"{key}: {chars_sort[key]}")
+    
 
 
 def get_book_text(path):
